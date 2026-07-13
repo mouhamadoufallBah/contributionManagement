@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contribution Management - Ajouter cotisation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .bg-cream-warm {
+            background-color: #fcf8f2;
+        }
+    </style>
+</head>
+<body class="bg-cream-warm text-slate-800 antialiased min-h-screen flex">
+
+    <aside class="w-64 bg-white border-r border-slate-200 flex flex-col justify-between shrink-0 min-h-screen">
+        <div>
+            <div class="p-6 border-b border-slate-100 flex items-center gap-3">
+                <div class="w-8 h-8 bg-[#f28f44] rounded-xl flex items-center justify-center text-white text-lg">
+                    <i class="fa-solid fa-snowflake"></i>
+                </div>
+                <span class="font-extrabold text-[#f28f44] text-lg tracking-tight">Cotisation</span>
+            </div>
+            
+            <nav class="p-4 space-y-1">
+                <a href="../dashboard.html" class="flex items-center gap-3 px-4 py-3 text-sm font-semibold rounded-xl text-slate-500 hover:bg-slate-50 transition-all">
+                    <i class="fa-solid fa-house text-base"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="../notification/notification.html" class="flex items-center gap-3 px-4 py-3 text-sm font-semibold rounded-xl text-slate-500 hover:bg-slate-50 transition-all">
+                    <i class="fa-solid fa-bell text-base"></i>
+                    <span>Notifications</span>
+                </a>
+                <a href="../gestionApprenant/listApprenant.html" class="flex items-center gap-3 px-4 py-3 text-sm font-semibold rounded-xl text-slate-500 hover:bg-slate-50 transition-all">
+                    <i class="fa-solid fa-user-gear text-base"></i>
+                    <span>Gestion des apprenant</span>
+                </a>
+                <a href="../gestionCotisation/listCotisation.html" class="flex items-center gap-3 px-4 py-3 text-sm font-bold rounded-xl text-[#f28f44] bg-[#fcf8f2]/50">
+                    <i class="fa-solid fa-wallet text-base"></i>
+                    <span>Gestion des cotisation</span>
+                </a>
+                <a href="../gestionCampagne/listCampagne.html" class="flex items-center gap-3 px-4 py-3 text-sm font-semibold rounded-xl text-slate-500 hover:bg-slate-50 transition-all">
+                    <i class="fa-solid fa-clock text-base"></i>
+                    <span>Gestion campagne</span>
+                </a>
+            </nav>
+        </div>
+
+        <div class="p-4 border-t border-slate-100">
+            <a href="../../../index.html" class="flex items-center gap-3 px-4 py-3 text-sm font-semibold text-slate-500 hover:bg-rose-50 hover:text-rose-600 rounded-xl transition-all">
+                <i class="fa-solid fa-arrow-right-from-bracket text-base"></i>
+                <span>Deconnexion</span>
+            </a>
+        </div>
+    </aside>
+
+    <main class="flex-1 p-8 space-y-6 overflow-y-auto">
+        
+        <div class="bg-white px-6 py-4 rounded-xl border border-slate-100 flex items-center justify-between shadow-sm">
+            <div class="flex items-center gap-2 text-sm text-slate-500 font-semibold">
+                <i class="fa-solid fa-wallet text-[#f28f44]"></i>
+                <a href="./listCotisation.html" class="hover:text-slate-800">Gestion cotisation</a>
+                <i class="fa-solid fa-chevron-right text-[10px] text-slate-400"></i>
+                <span class="text-[#f28f44] font-bold">Ajouter cotisation</span>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-3xl border border-slate-100 shadow-sm p-8 max-w-4xl mx-auto">
+            <h2 class="text-xl font-bold text-slate-900 mb-8">Enregistrer cotisation</h2>
+            
+            <form action="./listCotisation.html" class="space-y-6">
+                <div class="space-y-2">
+                    <label class="text-sm font-semibold text-slate-700">Campagne</label>
+                    <input type="text" value="cotisation hebdomadaire" required class="w-full border border-slate-200 px-4 py-3 rounded-xl text-sm focus:outline-none focus:border-orange-500 transition-colors">
+                </div>
+
+                <div class="space-y-2">
+                    <label class="text-sm font-semibold text-slate-700">Date</label>
+                    <input type="text" value="2026/07/12" required class="w-full border border-slate-200 px-4 py-3 rounded-xl text-sm focus:outline-none focus:border-orange-500 transition-colors">
+                </div>
+
+                <div class="space-y-2">
+                    <label class="text-sm font-semibold text-slate-700">Apprenant</label>
+                    <input type="text" value="Aicha Sy" required class="w-full border border-slate-200 px-4 py-3 rounded-xl text-sm focus:outline-none focus:border-orange-500 transition-colors">
+                </div>
+
+                <div class="space-y-2">
+                    <label class="text-sm font-semibold text-slate-700">Montant</label>
+                    <input type="text" value="500" required class="w-full border border-slate-200 px-4 py-3 rounded-xl text-sm focus:outline-none focus:border-orange-500 transition-colors">
+                </div>
+
+                <div class="pt-4">
+                    <button type="submit" class="w-full bg-[#f28f44] hover:bg-[#e07d32] text-white font-bold py-3.5 px-4 rounded-xl text-center transition-all shadow-md">
+                        Enregistrer
+                    </button>
+                </div>
+            </form>
+        </div>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,151 @@
+  <!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contribution Management - Gestion campagne</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .bg-cream-warm {
+            background-color: #fcf8f2;
+        }
+    </style>
+</head>
+<body class="bg-cream-warm text-slate-800 antialiased min-h-screen flex">
+
+    <aside class="w-64 bg-white border-r border-slate-200 flex flex-col justify-between shrink-0 min-h-screen">
+        <div>
+            <div class="p-6 border-b border-slate-100 flex items-center gap-3">
+                <div class="w-8 h-8 bg-[#f28f44] rounded-xl flex items-center justify-center text-white text-lg">
+                    <i class="fa-solid fa-snowflake"></i>
+                </div>
+                <span class="font-extrabold text-[#f28f44] text-lg tracking-tight">Cotisation</span>
+            </div>
+            
+            <nav class="p-4 space-y-1">
+                <a href="../dashboard.html" class="flex items-center gap-3 px-4 py-3 text-sm font-semibold rounded-xl text-slate-500 hover:bg-slate-50 transition-all">
+                    <i class="fa-solid fa-house text-base"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="../notification/notification.html" class="flex items-center gap-3 px-4 py-3 text-sm font-semibold rounded-xl text-slate-500 hover:bg-slate-50 transition-all">
+                    <i class="fa-solid fa-bell text-base"></i>
+                    <span>Notifications</span>
+                </a>
+                <a href="../gestionApprenant/listApprenant.html" class="flex items-center gap-3 px-4 py-3 text-sm font-semibold rounded-xl text-slate-500 hover:bg-slate-50 transition-all">
+                    <i class="fa-solid fa-user-gear text-base"></i>
+                    <span>Gestion des apprenant</span>
+                </a>
+                <a href="../gestionCotisation/listCotisation.html" class="flex items-center gap-3 px-4 py-3 text-sm font-semibold rounded-xl text-slate-500 hover:bg-slate-50 transition-all">
+                    <i class="fa-solid fa-wallet text-base"></i>
+                    <span>Gestion des cotisation</span>
+                </a>
+                <a href="../gestionCampagne/listCampagne.html" class="flex items-center gap-3 px-4 py-3 text-sm font-bold rounded-xl text-[#f28f44] bg-[#fcf8f2]/50">
+                    <i class="fa-solid fa-clock text-base"></i>
+                    <span>Gestion campagne</span>
+                </a>
+            </nav>
+        </div>
+
+        <div class="p-4 border-t border-slate-100">
+            <a href="../../../index.html" class="flex items-center gap-3 px-4 py-3 text-sm font-semibold text-slate-500 hover:bg-rose-50 hover:text-rose-600 rounded-xl transition-all">
+                <i class="fa-solid fa-arrow-right-from-bracket text-base"></i>
+                <span>Deconnexion</span>
+            </a>
+        </div>
+    </aside>
+
+    <main class="flex-1 p-8 space-y-6 overflow-y-auto">
+        
+        <div class="bg-white px-6 py-4 rounded-xl border border-slate-100 flex items-center gap-3 shadow-sm">
+            <i class="fa-solid fa-clock text-[#f28f44] text-sm"></i>
+            <span class="text-sm font-bold text-slate-500">Gestion campagne</span>
+        </div>
+
+        <div class="flex justify-end">
+            <a href="./addCampagne.html" class="bg-[#f28f44] hover:bg-[#e07d32] text-white font-bold px-6 py-3 rounded-xl text-sm transition-all shadow-md">
+                Ajouter campagne
+            </a>
+        </div>
+
+        <div class="bg-white rounded-3xl border border-slate-100 shadow-sm overflow-hidden">
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse text-sm">
+                    <thead>
+                        <tr class="border-b border-slate-100 text-xs font-bold text-slate-400 uppercase tracking-wider bg-slate-50/50">
+                            <th class="p-6">Type</th>
+                            <th class="p-6">Montant par personne</th>
+                            <th class="p-6">STATUS</th>
+                            <th class="p-6">Date cloture</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-100 text-slate-600">
+                        <tr>
+                            <td class="p-6 font-bold text-slate-900">Campagne 10</td>
+                            <td class="p-6 font-semibold text-slate-700">500</td>
+                            <td class="p-6">
+                                <span class="px-4 py-1.5 text-xs font-bold rounded-full bg-emerald-700 text-white">En cours</span>
+                            </td>
+                            <td class="p-6 font-semibold text-slate-500">10/07/2026</td>
+                        </tr>
+                        <tr>
+                            <td class="p-6 font-bold text-slate-900">Campagne 9</td>
+                            <td class="p-6 font-semibold text-slate-700">100</td>
+                            <td class="p-6">
+                                <span class="px-4 py-1.5 text-xs font-bold rounded-full bg-rose-600 text-white">Cloturer</span>
+                            </td>
+                            <td class="p-6 font-semibold text-slate-500">10/07/2026</td>
+                        </tr>
+                        <tr>
+                            <td class="p-6 font-bold text-slate-900">Campagne 8</td>
+                            <td class="p-6 font-semibold text-slate-700">300</td>
+                            <td class="p-6">
+                                <span class="px-4 py-1.5 text-xs font-bold rounded-full bg-emerald-700 text-white">En cours</span>
+                            </td>
+                            <td class="p-6 font-semibold text-slate-500">10/07/2026</td>
+                        </tr>
+                        <tr>
+                            <td class="p-6 font-bold text-slate-900">Campagne 7</td>
+                            <td class="p-6 font-semibold text-slate-700">1000</td>
+                            <td class="p-6">
+                                <span class="px-4 py-1.5 text-xs font-bold rounded-full bg-emerald-700 text-white">En cours</span>
+                            </td>
+                            <td class="p-6 font-semibold text-slate-500">10/07/2026</td>
+                        </tr>
+                        <tr>
+                            <td class="p-6 font-bold text-slate-900">Campagne 6</td>
+                            <td class="p-6 font-semibold text-slate-700">500</td>
+                            <td class="p-6">
+                                <span class="px-4 py-1.5 text-xs font-bold rounded-full bg-emerald-700 text-white">En cours</span>
+                            </td>
+                            <td class="p-6 font-semibold text-slate-500">10/07/2026</td>
+                        </tr>
+                        <tr>
+                            <td class="p-6 font-bold text-slate-900">Campagne 5</td>
+                            <td class="p-6 font-semibold text-slate-700">5000</td>
+                            <td class="p-6">
+                                <span class="px-4 py-1.5 text-xs font-bold rounded-full bg-emerald-700 text-white">En cours</span>
+                            </td>
+                            <td class="p-6 font-semibold text-slate-500">10/07/2026</td>
+                        </tr>
+                        <tr>
+                            <td class="p-6 font-bold text-slate-900">Campgane 4</td>
+                            <td class="p-6 font-semibold text-slate-700">1000</td>
+                            <td class="p-6">
+                                <span class="px-4 py-1.5 text-xs font-bold rounded-full bg-emerald-700 text-white">En cours</span>
+                            </td>
+                            <td class="p-6 font-semibold text-slate-500">10/07/2026</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </main>
+
+</body>
+</html>
